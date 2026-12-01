@@ -87,6 +87,8 @@ Final verified execution results:
 
 ## Limitations
 
+The application uses fictional data and does not connect to a database or live booking service.
+
 The application uses a fixed reference time of 09:00 AM.
 
 Automated UI tests verify rendered components but do not simulate complete browser interactions.
