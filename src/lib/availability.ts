@@ -47,7 +47,7 @@ export const validateInterval = (
     messages.push(`Start time must be strictly after the current time (${minutesToLabel(currentMinutes)}).`);
   }
   if (end - start > 120) {
-    messages.push('A booking cannot be longer than 120 minutes.');
+    messages.push(`Selected duration is ${end - start} minutes. Maximum allowed duration is 120 minutes. Please select a shorter time interval.`);
   }
 
   return { ok: messages.length === 0, messages };

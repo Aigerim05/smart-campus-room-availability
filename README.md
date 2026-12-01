@@ -76,18 +76,18 @@ npm run build
 
 ## Testing
 
-The final application contains 69 automated tests across eight test files.
+The final application contains 70 automated tests across eight test files.
 
 The tests cover existing availability rules, filtering, blocked rooms, selection logic, and component rendering.
 
 Final verified execution results:
 - TypeScript check: Passed
-- Automated tests: 69/69 passed
+- Automated tests: 70/70 passed
 - Production build: Passed
 
 ## Limitations
 
-The application uses fictional data and does not connect to a database or live booking service.
+The application uses a fixed reference time of 09:00 AM.
 
 Automated UI tests verify rendered components but do not simulate complete browser interactions.
 

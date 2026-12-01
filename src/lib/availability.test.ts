@@ -65,7 +65,17 @@ describe('validateInterval', () => {
   it('T07: 121 minutes -> validation fails (exceeds max duration)', () => {
     const result = validateInterval(720, 841, NOW);
     expect(result.ok).toBe(false);
-    expect(result.messages).toContain('A booking cannot be longer than 120 minutes.');
+    expect(result.messages).toContain('Selected duration is 121 minutes. Maximum allowed duration is 120 minutes. Please select a shorter time interval.');
+  });
+
+  it('R3: 121 minutes returns clear duration feedback', () => {
+    const result = validateInterval(600, 721, NOW);
+
+    expect(result.ok).toBe(false);
+    expect(result.messages).toHaveLength(1);
+    expect(result.messages[0]).toContain('121 minutes');
+    expect(result.messages[0]).toContain('120 minutes');
+    expect(result.messages[0]).toContain('Please select a shorter time interval.');
   });
 
   it('T16: start one minute after now -> validation passes and room is available', () => {
