@@ -76,13 +76,13 @@ npm run build
 
 ## Testing
 
-The final application contains 62 automated tests across seven test files.
+The final application contains 69 automated tests across eight test files.
 
 The tests cover existing availability rules, filtering, blocked rooms, selection logic, and component rendering.
 
 Final verified execution results:
 - TypeScript check: Passed
-- Automated tests: 62/62 passed
+- Automated tests: 69/69 passed
 - Production build: Passed
 
 ## Limitations
